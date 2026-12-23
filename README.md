@@ -2,7 +2,15 @@
 
 Custom nodes for ComfyUI that swap the people in a video with your own photos. Everything runs locally with MiniMax H3.
 
-Made by Model Chief.
+Made by Model Chief. The original project is https://github.com/ModelChief/ComfyUI-ModelJutsu
+
+> This is a fork by AI Injection. The nodes are Model Chief's work and are unchanged. The only addition (December 2026) is `runpod-install.sh`, which sets everything up on a Runpod ComfyUI pod. Same licence, GPL-3.0.
+>
+> In the pod's web terminal, once ComfyUI has opened in your browser:
+>
+> ```
+> curl -sL https://raw.githubusercontent.com/ainjection/ComfyUI-ModelJutsu/main/runpod-install.sh | bash
+> ```
 
 ## Install
 
